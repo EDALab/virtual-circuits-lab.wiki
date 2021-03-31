@@ -1,0 +1,2 @@
+To perform measurement of the current, the SPICE convention is to add a 0 volt voltage source and obtain the current using the name of that voltage source.  
+For details, please refer to the method `define_circuit` (only the ammeter part), `calculate_amp` or `display_amp`.
