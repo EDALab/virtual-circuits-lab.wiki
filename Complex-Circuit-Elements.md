@@ -1,0 +1,3 @@
+1. Diode
+2. BJT (NPN, PNP)
+3. MOSFET (NMOS, PMOS)
