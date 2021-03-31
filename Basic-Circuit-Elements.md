@@ -6,4 +6,4 @@
 6. Capacitor
 7. Inductor
 8. Voltmeter
-9. Ammeter
+9. [Ammeter](https://github.com/EDALab/virtual-circuits-lab/wiki/Ammeter)
