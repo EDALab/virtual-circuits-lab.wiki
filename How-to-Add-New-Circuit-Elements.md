@@ -1,1 +1,3 @@
-Add the element definition in the method `define_circuit` in `spice/simulate.py`. For details about how to define a circuit element using PySpice method invocation, please refer to the official document of [PySpice](https://pyspice.fabrice-salvaire.fr/)
+Add the element definition in the method `define_circuit` in `spice/simulate.py`. For details about how to define a circuit element using PySpice method invocation, please refer to the official documentation of [PySpice](https://pyspice.fabrice-salvaire.fr/).
+
+A useful note: the [Examples](https://pyspice.fabrice-salvaire.fr/releases/v1.4/examples/index.html) in the official documentation is significantly helpful! Please make sure to check them before adding a new circuit element. However, please cross reference the earlier versions (especially v1.3) to obtain more information, as the official documentation is not complete yet.
