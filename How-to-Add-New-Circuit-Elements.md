@@ -1,0 +1,1 @@
+Add the element definition in the method `define_circuit` in `spice/simulate.py`. For details about how to define a circuit element using PySpice method invocation, please refer to the official document of [PySpice](https://pyspice.fabrice-salvaire.fr/)
