@@ -4,13 +4,13 @@
 
 ### Shorter-term user stories:
 
-* [ ] As a Student, I want to be able to build and edit a circuit so I can complete assignments. 
+* [x] As a Student, I want to be able to build and edit a circuit so I can complete assignments. 
 
-* [ ] As a Student, I want to be able to run simulations on a circuit so that I can verify my circuit designs. 
+* [x] As a Student, I want to be able to run simulations on a circuit so that I can verify my circuit designs. 
 
-* [ ] As a student, I want to be able to undo a change I made to a given/assigned circuit so I can correct mistakes I made.
+* [x] As a student, I want to be able to undo a change I made to a given/assigned circuit so I can correct mistakes I made.
 
-* [ ] As a student, I want to be able to clear the circuit I made so that I can start from scratch and save time. 
+* [x] As a student, I want to be able to clear the circuit I made so that I can start from scratch and save time. 
 
 * [ ] As a student, I want to be able to login using my McGill credentials so that I have a dedicated workspace to keep track of work. 
 
@@ -22,7 +22,7 @@
 
 * [ ] As a student, I want to be able to view the history of all assignments so that I can keep track of my work in a course.  
 
-* [ ] As a student, I want to be able to see timing diagrams so that I can understand circuit behavior over time. 
+* [x] As a student, I want to be able to see timing diagrams so that I can understand circuit behavior over time. 
 
 * [ ] As a Student, I want to be able to perform simulations on a black-box element so that I can identify the circuit element under test.
 
