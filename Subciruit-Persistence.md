@@ -1,1 +1,8 @@
-<p> Test </p>
+<h2> Subcircuit Creation </h2>
+<br>
+<p> A subcircuit, i.e., a subcircuit _netlist_, is created only once in our implementation to avoid excess computation. When a subcircuit is assembled in the frontend, the backend receives a JSON with the components that create said subcircuit. The backend takes this JSON, extracts the important information needed for subcircuit creation (subcircuit name, part type, is black box boolean, components, connect, and port identifiers) and stores it in the database.</p> <br>
+<p> We are using MongoDB's local server setup to create a database on our local machines. Creation of models for the database is contained in "model" folder. The connection to the database is done in a separate file called "MongoConnection.py," located at the root of the project. We chose to encapsulate this connection in its own file for easy access and modification for any incoming teams. </p>
+<br>
+<p> NOTE ON WHEN WE STORE THE SUBCIRCUIT </p>
+<br>
+<p> Once a subcircuit is used as a component in a circuit and the user wishes to perform simulation, a call is made to the database to query for a subcircuit with the given name. Note that name is the identifier for subcircuits and must be unique. Once the subcircuit is found, its features are extracted, and a call to the subcircuit constructor is made to assemble the netlist. Now that we have the subcircuit netlist created, we may add the subcircuit netlist to the circuit netlist and perform simulation. </p>
